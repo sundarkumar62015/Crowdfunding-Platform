@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Advanced Crowdfunding Platform</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+
+    <div class="navbar">
+
+      <h2>FundRaise</h2>
+
+      <div class="nav-links">
+
+        <a href="#">Home</a>
+
+        <a href="#">Projects</a>
+
+        <a href="#">About</a>
+
+        <a href="#">Contact</a>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="hero">
+
+      <h1>Crowdfunding Platform</h1>
+
+      <p>
+        Support innovative ideas and help creators achieve their goals.
+      </p>
+
+    </div>
+
+
+
+    <div class="form-box">
+
+      <h2>Create Project</h2>
+
+      <input
+        type="text"
+        id="title"
+        placeholder="Project Title"
+      >
+
+      <textarea
+        id="description"
+        rows="4"
+        placeholder="Project Description"
+      ></textarea>
+
+      <input
+        type="number"
+        id="goal"
+        placeholder="Funding Goal (₹)"
+      >
+
+      <input
+        type="text"
+        id="image"
+        placeholder="Project Image URL"
+      >
+
+
+      <button onclick="addProject()">
+        Create Project
+      </button>
+
+
+      <button
+        onclick="clearProjects()"
+        class="clear-btn"
+      >
+        Delete All Projects
+      </button>
+
+    </div>
+
+
+
+    <div
+      class="projects"
+      id="projects"
+    ></div>
+
+  </div>
+
+
+
+  <footer>
+
+    <p>
+      © 2026 FundRaise | Developed by Sundar Kumar
+    </p>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
